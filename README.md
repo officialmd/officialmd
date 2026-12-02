@@ -4,4 +4,4 @@
 
 [mohamadd.com](https://mohamadd.com)
  
-![Profile views](https://komarev.com/ghpvc/?username=officialmd&label=Profile%20views&color=0b0a12&style=flat)
+<img src="https://komarev.com/ghpvc/?username=officialmd&color=blueviolet&style=Plastic">
