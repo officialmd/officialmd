@@ -1,7 +1,9 @@
-### Hi there 👋, I'm Mohamad!
+<p align="center">
+  <a href="https://mohamadd.com">
+    <img src="./banner.svg" alt="mohamadd.com" width="100%">
+  </a>
+</p>
 
-<h3><a id="user-content-about-me" class="anchor" aria-hidden="true" href="#about-me">
-
-[mohamadd.com](https://mohamadd.com)
- 
-<img src="https://komarev.com/ghpvc/?username=officialmd&color=blueviolet&style=Plastic">
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=officialmd&label=PROFILE%20VIEWS&color=0d1117&style=flat-square" alt="Profile views">
+</p>
